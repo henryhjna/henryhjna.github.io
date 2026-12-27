@@ -1,1 +1,5 @@
+User-agent: *
+Allow: /
+
 Sitemap: https://henryhjna.github.io/student-voices/sitemap.xml
+Sitemap: https://henryhjna.github.io/sitemap.txt
